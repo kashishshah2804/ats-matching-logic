@@ -1,0 +1,11 @@
+streamlit
+faiss-cpu
+numpy
+requests
+scikit-learn
+rapidfuzz
+pydantic
+python-docx
+pdfplumber
+pillow
+pytesseract
